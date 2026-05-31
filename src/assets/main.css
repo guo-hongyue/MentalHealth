@@ -1,0 +1,16 @@
+/* src/assets/main.css */
+:root {
+  --el-color-primary: #67C23A !important;
+  --el-color-primary-light-3: #a3da87 !important;
+  --el-color-primary-light-5: #c2e7b0 !important;
+  --el-color-primary-light-7: #e1f3d8 !important;
+  --el-color-primary-light-8: #f0f9eb !important;
+  --el-color-primary-light-9: #f5fbf0 !important;
+  --el-color-primary-dark-2: #5daf34 !important;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f9eb;
+}
